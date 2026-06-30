@@ -41,7 +41,7 @@ export function AnimatedSection({
       y: 0,
       scale: 1,
       transition: {
-        type: "spring",
+        type: "spring" as const,
         damping: 20,
         stiffness: 100,
         delay: delay,
@@ -56,7 +56,7 @@ export function AnimatedSection({
     visible: {
       opacity: 1,
       y: 0,
-      transition: { type: "spring", damping: 20, stiffness: 100 },
+      transition: { type: "spring" as const, damping: 20, stiffness: 100 },
     },
   };
 
@@ -92,7 +92,7 @@ export const AnimatedItem = ({ children, className }: { children: ReactNode; cla
     <motion.div
       variants={{
         hidden: { opacity: 0, y: 20, scale: 0.95 },
-        visible: { opacity: 1, y: 0, scale: 1, transition: { type: "spring", damping: 20, stiffness: 100 } }
+        visible: { opacity: 1, y: 0, scale: 1, transition: { type: "spring" as const, damping: 20, stiffness: 100 } }
       }}
       className={className}
     >
